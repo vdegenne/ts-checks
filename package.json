@@ -1,0 +1,6 @@
+{
+	"name": "ts-checks",
+	"type": "module",
+	"version": "0.0.5",
+	"types": "./checkers.d.ts"
+}
